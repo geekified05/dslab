@@ -1,0 +1,17 @@
+<students>
+	<student>
+		<Name>Srinivas</Name>
+		<Age>20</Age>
+		<Marks>80</Marks>
+	</student>
+	<student>
+		<Name>Nalini</Name>
+		<Age>47</Age>
+		<Marks>90</Marks>
+	</student>
+	<student>
+		<Name>Bhaskar</Name>
+		<Age>54</Age>
+		<Marks>95</Marks>
+	</student>
+</students>
